@@ -1,0 +1,1 @@
+Bookini lets users browse available services or time slots, make bookings in a few clicks, and manage them from one place. It also gives providers or admins the tools to manage availability, confirm or cancel reservations, and keep everything organized.
